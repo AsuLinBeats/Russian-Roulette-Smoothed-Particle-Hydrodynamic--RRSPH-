@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\unity_proj\\SPH_Diss\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|D:\\unity_proj\\SPH_Diss\\assets\\scripts\\sph.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sph.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|D:\\unity_proj\\SPH_Diss\\assets\\scripts\\testingshderwithimportancesamplingadjusted.compute||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\testingshderwithimportancesamplingadjusted.compute||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|D:\\unity_proj\\SPH_Diss\\assets\\scripts\\recorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\recorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|D:\\unity_proj\\SPH_Diss\\assets\\scripts\\data collection\\datalogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\data collection\\datalogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|D:\\unity_proj\\SPH_Diss\\assets\\scripts\\testshaderwithbasicrr.compute||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\testshaderwithbasicrr.compute||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|D:\\unity_proj\\SPH_Diss\\assets\\scripts\\sphimprotance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sphimprotance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|D:\\unity_proj\\SPH_Diss\\assets\\scripts\\traditiional.compute||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\traditiional.compute||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|D:\\unity_proj\\SPH_Diss\\assets\\scripts\\sphdatacollector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sphdatacollector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|d:\\unity_proj\\sph_diss\\assets\\scripts\\testingshaderwithimprotancerrresevoir.compute||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{86330A7E-2998-6337-595C-35485A4E2CA7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\testingshaderwithimprotancerrresevoir.compute||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity_proj\\SPH_Diss\\assets\\scripts\\assistant\\fps display.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\scripts\\assistant\\fps display.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SPHDataCollector.cs",
+              "DocumentMoniker": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\SPHDataCollector.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SPHDataCollector.cs",
+              "ToolTip": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\SPHDataCollector.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SPHDataCollector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T04:26:16.806Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{34c7837f-3b3a-449c-bdf0-bdad86cbaf4a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TestingShaderWithImprotanceRRResevoir.compute",
+              "DocumentMoniker": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\TestingShaderWithImprotanceRRResevoir.compute",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TestingShaderWithImprotanceRRResevoir.compute",
+              "ToolTip": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\TestingShaderWithImprotanceRRResevoir.compute",
+              "RelativeToolTip": "Assets\\Scripts\\TestingShaderWithImprotanceRRResevoir.compute",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-08-16T15:11:12.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FPS Display.cs",
+              "DocumentMoniker": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\Assistant\\FPS Display.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Assistant\\FPS Display.cs",
+              "ToolTip": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\Assistant\\FPS Display.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Assistant\\FPS Display.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T02:23:25.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TestingShderWithImportanceSamplingAdjusted.compute",
+              "DocumentMoniker": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\TestingShderWithImportanceSamplingAdjusted.compute",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TestingShderWithImportanceSamplingAdjusted.compute",
+              "ToolTip": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\TestingShderWithImportanceSamplingAdjusted.compute",
+              "RelativeToolTip": "Assets\\Scripts\\TestingShderWithImportanceSamplingAdjusted.compute",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-08-16T10:19:06.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Recorder.cs",
+              "DocumentMoniker": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\Recorder.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Recorder.cs",
+              "ToolTip": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\Recorder.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Recorder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T11:08:05.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataLogger.cs",
+              "DocumentMoniker": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\Data collection\\DataLogger.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Data collection\\DataLogger.cs",
+              "ToolTip": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\Data collection\\DataLogger.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Data collection\\DataLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:32:26.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SPHIMPROTANCE.cs",
+              "DocumentMoniker": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\SPHIMPROTANCE.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SPHIMPROTANCE.cs",
+              "ToolTip": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\SPHIMPROTANCE.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SPHIMPROTANCE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T07:27:52.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SPH.cs",
+              "DocumentMoniker": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\SPH.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SPH.cs",
+              "ToolTip": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\SPH.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SPH.cs",
+              "ViewState": "AgIAACkBAAAAAAAAAAAIwAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T08:26:57.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Traditiional.compute",
+              "DocumentMoniker": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\Traditiional.compute",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Traditiional.compute",
+              "ToolTip": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\Traditiional.compute",
+              "RelativeToolTip": "Assets\\Scripts\\Traditiional.compute",
+              "ViewState": "AgIAAB4BAAAAAAAAAAAmwDMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-08-09T04:33:26.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TestShaderWithBasicRR.compute",
+              "DocumentMoniker": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\TestShaderWithBasicRR.compute",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TestShaderWithBasicRR.compute",
+              "ToolTip": "D:\\unity_proj\\SPH_Diss\\Assets\\Scripts\\TestShaderWithBasicRR.compute",
+              "RelativeToolTip": "Assets\\Scripts\\TestShaderWithBasicRR.compute",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-08-16T10:59:36.12Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

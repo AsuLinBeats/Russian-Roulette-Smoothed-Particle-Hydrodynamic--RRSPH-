@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 618e0a838d6601b4191f17c518488522
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - collisionSphere: {instanceID: 0}
+  - particleMesh: {instanceID: 0}
+  - particleMaterial: {instanceID: 0}
+  - shader: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
